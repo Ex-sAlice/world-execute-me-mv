@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080924">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; media-src data: blob:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>在场证明（第二版）　/　world.execute(me);　·　Mili</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{--red:#ff3448;--milk:#fafaff;--ink:#0a1034}
+html,body{height:100%;margin:0;background:#070a1a;color:white;overflow:hidden;overscroll-behavior:none;user-select:none;-webkit-user-select:none;color-scheme:dark}
+body{font:14px system-ui,"Microsoft Yahei UI",sans-serif;display:grid;place-items:center}
+#sheet{display:block;outline:none;position:relative;overflow:hidden;cursor:crosshair;touch-action:none;width:min(100vw,177.7777778vh);height:min(100vh,56.25vw);-webkit-tap-highlight-color:transparent}
+@supports(height:100dvh){#sheet{width:min(100vw,177.7777778dvh);height:min(100dvh,56.25vw)}}
+canvas{display:block;width:100%;height:100%;position:absolute;inset:0;pointer-events:none}
+audio{display:none}
+button,input{font:inherit;cursor:pointer;outline-offset:2px}
+button{display:grid;place-items:center;border:0;color:inherit;background:none;padding:0;width:34px;height:34px;border-radius:50%}
+button:focus-visible,input:focus-visible,.poster-action:focus-visible{outline:2px solid #f34662}
+button svg{width:22px;height:22px;stroke-linecap:round;stroke-linejoin:round;stroke:currentColor;stroke-width:1.8;fill:none}
+#transport{position:absolute;left:50%;bottom:clamp(5px,1.65vh,24px);transform:translate(-50%,0);width:min(736px,93%);max-height:60px;height:clamp(42px,6.6vh,56px);display:flex;padding:6px 14px;justify-content:center;align-items:center;gap:11px;color:var(--milk);border:1px solid #dfe6ff32;border-radius:28px;background:#080c31eb;box-shadow:0 4px 28px #03072226;cursor:default;transition:opacity .18s ease,transform .18s ease}
+#transport[aria-hidden=true]{opacity:0;pointer-events:none;transform:translate(-50%,12px)}
+#transport button,#expand{flex:none}
+#counter{font:500 13px/1.2 ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums;white-space:nowrap;flex:none}
+#duration{color:#a6b3ea}
+#transport #seek{flex:1;min-width:22px}
+input[type=range]{--fill:0%;appearance:none;-webkit-appearance:none;min-width:0;margin:0;border:0;height:30px;background:linear-gradient(to right,var(--red) var(--fill),#bbc1eb6b var(--fill)) center / 100% 4px no-repeat;touch-action:none}
+input[type=range]::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:white}
+input[type=range]::-moz-range-thumb{width:12px;height:12px;border:none;border-radius:50%;background:white}
+#gain{width:78px;flex:none}
+#transport button:hover,#expand:hover{background:#98acf13b}
+#expand{position:absolute;right:16px;top:16px;color:white;background:#080c31bd;transition:opacity .2s}
+#expand[aria-hidden=true]:not(:focus-visible){opacity:0;pointer-events:none}
+#edition{position:absolute;inset:0;pointer-events:none}
+#edition button{position:absolute;border-radius:100px;pointer-events:all}
+#edition button:hover{background:transparent}
+#notice,#tip{position:absolute;left:50%;transform:translateX(-50%);font-size:clamp(12px,1.26vw,17px);padding:.63em 1.25em;letter-spacing:.06em;border-radius:24px;max-width:90%;background:#080d32e6;color:white;text-align:center;pointer-events:none}
+#tip{top:5%;margin:0;background:transparent}
+#notice{bottom:14%;margin:0;z-index:3}
+#rotate{display:none}
+[data-play="yes"] .triangle,[data-play="no"] .bars,[data-mute="yes"] .waves,[data-mute="no"] .x,[data-big="yes"] .out,[data-big="no"] .in{display:none}
+@media(max-width:730px),(max-height:450px){#gain,#duration{display:none}#transport{gap:7px;padding:3px 8px;height:41px}#transport button{width:31px;height:31px}#counter{font-size:11px}#transport svg{width:19px;height:19px}#expand{top:9px;right:10px;width:30px;height:30px}}
+@media(orientation:portrait) and (max-aspect-ratio:4/5){
+#rotate{position:absolute;bottom:max(5.2vh,env(safe-area-inset-bottom));font-size:13px;letter-spacing:.15em;display:block;color:#c4caf8}
+#rotate button{display:inline-block;color:white;border:1px solid #606694;border-radius:18px;margin-left:12px;padding:0 15px;width:auto}
+}
+@media(prefers-reduced-motion:reduce){#transport,#expand{transition:none}}
+</style>
+</head>
+<body>
+<main tabindex="0" id="sheet" aria-label="在场证明。画一笔或轻点播放，空格暂停或继续，方向键快进与快退，F 全屏，M 静音。">
+<canvas id="painting" width="1920" height="1080" aria-label="与此刻的你合画的一首歌"></canvas>
+<canvas id="foil" width="1920" height="1080" aria-hidden="true"></canvas>
+<aside id="edition" aria-label="片尾" hidden></aside>
+<nav id="transport" aria-label="播放控制" aria-hidden="true" hidden>
+<button id="pause" aria-label="播放" data-play="no" title="播放或暂停（空格）">
+<svg viewBox="0 0 24 24"><path class="triangle" d="M7 4L20 12L7 20Z" fill="currentColor"/><path class="bars" d="M8 5V19M16 5V19" stroke-width="4"/></svg></button>
+<div id="counter"><span id="position">0:00</span><span id="duration"></span></div>
+<input type="range" min="0" max="212.35" step="any" value="0" id="seek" aria-label="播放进度">
+<button id="quiet" data-mute="no" title="静音或取消静音（M）" aria-label="静音"><svg viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z"/><path class="waves" d="M15.7 9Q18.6 12 15.7 15M18 5.5Q24.5 12 18 18.5"/><path class="x" d="M16 9L22 15M16 15L22 9"/></svg></button>
+<input type="range" id="gain" aria-label="音量" min="0" max="1" step=".01" value="1">
+<button id="home" title="返回封面，重新落笔（R）" aria-label="返回封面"><svg viewBox="0 0 24 24"><path d="M4 9A8 8 0 1 1 4.8 16M4 4V9H9"/></svg></button>
+<button id="big" data-big="no" aria-label="全屏" title="全屏（F）"><svg viewBox="0 0 24 24"><path class="out" d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/><path class="in" d="M4 9H9V4M15 4V9H20M20 15H15V20M9 20V15H4"/></svg></button>
+</nav>
+<button id="expand" aria-label="全屏" aria-hidden="true" title="全屏（F）"></button>
+<p id="tip">正在着墨</p>
+<p id="notice" role="status" aria-live="polite" hidden></p>
+</main>
+<div id="rotate">横屏观看更清楚<button id="rotateBig" type="button">全屏</button></div>
+<audio id="audio" preload="auto" src="data:audio/mpeg;base64,{{music}}"></audio>
+<script>
+'use strict';
+(()=>{
+/* pigments */
+/* ink */
+/* door */
+})();
+</script>
+<!--
+{{notices}}
+-->
+</body>
+</html>

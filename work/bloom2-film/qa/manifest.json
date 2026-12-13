@@ -1,0 +1,383 @@
+{
+  "source": "96afcd6fd530745a66a5c5110d6a1a10dfc5c0286fad2a29701bfd6d2c39923e",
+  "render": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+  "recipe": "e564ba3be81ebf8af904bee8f3cc727c1fc066d000fff5c9be8d521dae5b03a5",
+  "browser": "Chrome/158.0.8127.108",
+  "meta": {
+    "tag": "C97FA256",
+    "lobes": 7,
+    "bend": 0.2520397443324327,
+    "signed": [
+      928.042,
+      319.3445,
+      87.11000000000001
+    ],
+    "len": 574.3302392610536,
+    "strokes": 266,
+    "gl": true,
+    "width": 3840,
+    "height": 2160,
+    "sourceSamples": 9364655,
+    "seconds": 212.35045351473923,
+    "lead": 2.3,
+    "fps": 60,
+    "frames": 12879
+  },
+  "count": 12879,
+  "files": [
+    {
+      "start": 0,
+      "end": 960,
+      "a": "2af96caa6131457e3dde563e6019c5d75335766677ffeee1deae63313a970a31",
+      "b": "4eef157f4af2c440f1bebdb796e9dfef0976277fa657ef3fda87f490656628a4",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "dc41a9b74683e0b8dadaa95ba9a90eaa6be1f476fa0c1b15bf781d36054ef6d2",
+      "bytes": [
+        194367266,
+        27767341
+      ]
+    },
+    {
+      "start": 960,
+      "end": 1920,
+      "a": "3940b44d316b81136c65a954cc289149cc5125d0fd24d4ffb7294a927aaf4209",
+      "b": "aadc76ed19251441ac2f97c50354a6c6c9d6e2eee36017938ae60728461cb939",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "d27d95827914fdcc5acc5418174a1cd9343a940cd22ae9a2cf1d9871dfd04365",
+      "bytes": [
+        268615926,
+        45124794
+      ]
+    },
+    {
+      "start": 1920,
+      "end": 2880,
+      "a": "32eec6f1be65909ee0460dcb2f26b17350d898e6bf74976addf1513b721c95c6",
+      "b": "e08c1350b5710712da76cd432412e75521a70337fbaea921ce131bf6f6e14f39",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "e564ba3be81ebf8af904bee8f3cc727c1fc066d000fff5c9be8d521dae5b03a5",
+      "bytes": [
+        198476746,
+        29599961
+      ]
+    },
+    {
+      "start": 2880,
+      "end": 3840,
+      "a": "b3117f7eccfed82a922a84c9603e8528287083ca03f48670857003eaa251c34a",
+      "b": "f16ec8d14c0f82f8ba2624deedd03e6404f5e947e645603935299bdd6b77dd69",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "e564ba3be81ebf8af904bee8f3cc727c1fc066d000fff5c9be8d521dae5b03a5",
+      "bytes": [
+        210360981,
+        30695868
+      ]
+    },
+    {
+      "start": 3840,
+      "end": 4800,
+      "a": "542f54fbf770afa2ee8c3181c2aa7dafd5c623b8490f8ede75e2af90a8f101f2",
+      "b": "94b5f9fb3803dca103f6cb0dbd29e11a260f7e2d1e1778221d7c297ad12c5742",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "e564ba3be81ebf8af904bee8f3cc727c1fc066d000fff5c9be8d521dae5b03a5",
+      "bytes": [
+        211364758,
+        30922396
+      ]
+    },
+    {
+      "start": 4800,
+      "end": 5760,
+      "a": "7d2920e78e35556a3b75e0a67635d76b32c00db476dd6511b783af70a12ab3dc",
+      "b": "fe06552cb750511b71dca859db2706249a5c232cc9f3282a1edd72606f15354b",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "e564ba3be81ebf8af904bee8f3cc727c1fc066d000fff5c9be8d521dae5b03a5",
+      "bytes": [
+        174209092,
+        23967276
+      ]
+    },
+    {
+      "start": 5760,
+      "end": 6720,
+      "a": "21edfe7707ae736e16e76ada4d3674e1c794e54784a2a9ffb3555c1fbd87966c",
+      "b": "ca5ad51bd2af79f781e8d6e4549b6935b1cdd78eb80ce82ea23bed5184f06e11",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "e564ba3be81ebf8af904bee8f3cc727c1fc066d000fff5c9be8d521dae5b03a5",
+      "bytes": [
+        219878910,
+        35851194
+      ]
+    },
+    {
+      "start": 6720,
+      "end": 7680,
+      "a": "24526ca52380330abda9d3f10dd9495d3f4ff2931ae39af1b54bbce5e9eabfa8",
+      "b": "f61be6e4af52a48eb7caf3234642718853fed355796b76f6ef51b33fdf449db2",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "e564ba3be81ebf8af904bee8f3cc727c1fc066d000fff5c9be8d521dae5b03a5",
+      "bytes": [
+        206950150,
+        27429178
+      ]
+    },
+    {
+      "start": 7680,
+      "end": 8640,
+      "a": "e9b04a08dd0e47a2afb25ac1fc6cab37cecb0092794b876587806f57bc6f8fbe",
+      "b": "17823f60d700a66eb20e1c6896ffb7c2bd9a19a0ea59106c200f82db073500d6",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "e564ba3be81ebf8af904bee8f3cc727c1fc066d000fff5c9be8d521dae5b03a5",
+      "bytes": [
+        236751748,
+        39752475
+      ]
+    },
+    {
+      "start": 8640,
+      "end": 9600,
+      "a": "4d123be32340fe3cbabfbf9aa522ffc0bcff0f4187bd0c2b8e5a068324968828",
+      "b": "4bb95c00b5bc5c3491d489291a3d1abd58933bf7c2e419d161b788e857ee47b3",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "e564ba3be81ebf8af904bee8f3cc727c1fc066d000fff5c9be8d521dae5b03a5",
+      "bytes": [
+        261810929,
+        39196097
+      ]
+    },
+    {
+      "start": 9600,
+      "end": 10560,
+      "a": "1d226577975c8891e0d045cb9f156d31f7e9ca0275c1d51dbba06067cdd1e09a",
+      "b": "12fff2c131f5d276286dc5685403545c8fe519615f239ca0baa5f766d9b8e08e",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "e564ba3be81ebf8af904bee8f3cc727c1fc066d000fff5c9be8d521dae5b03a5",
+      "bytes": [
+        225323220,
+        31999007
+      ]
+    },
+    {
+      "start": 10560,
+      "end": 11520,
+      "a": "e7cbf0ead644762132503d18d1f2b01ff26b13b566e839265139500f24b20653",
+      "b": "feaa0955097c0217547b07958a89c4f7648083e60fedda3fc012df1534625abd",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "e564ba3be81ebf8af904bee8f3cc727c1fc066d000fff5c9be8d521dae5b03a5",
+      "bytes": [
+        214273296,
+        30200143
+      ]
+    },
+    {
+      "start": 11520,
+      "end": 12480,
+      "a": "a3523871aa981b3cafe20adfeaf3b5e1cba12291abc4bc7e82e1d98a489b422f",
+      "b": "0d0520ee9cfb9263d23136210152c3268ec2f984d81a2bb6364e1a7965c96024",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "e564ba3be81ebf8af904bee8f3cc727c1fc066d000fff5c9be8d521dae5b03a5",
+      "bytes": [
+        251844636,
+        43260433
+      ]
+    },
+    {
+      "start": 12480,
+      "end": 12879,
+      "a": "af46e1a732d4dfdbaf59d2316105f9b26f9516dcbc20e1a8f53297466a9b5b1b",
+      "b": "90e03ca2cf3a764b6a3d7c3c6db16b6db9eb85d382fb245fa0330422f34c3ac8",
+      "source": "b07cbf6412ab6957e14d8f6b13fe41ae4b6d27b17d9f4fb4014b560066a08df4",
+      "recipe": "e564ba3be81ebf8af904bee8f3cc727c1fc066d000fff5c9be8d521dae5b03a5",
+      "bytes": [
+        89882038,
+        10889990
+      ]
+    }
+  ],
+  "start": "2026-12-13T07:23:39.428Z",
+  "reconnects": [
+    {
+      "frame": 3378,
+      "linkFrame": 1458,
+      "attempt": 1,
+      "bytes": 0
+    },
+    {
+      "frame": 5673,
+      "linkFrame": 2295,
+      "attempt": 1,
+      "bytes": 0
+    },
+    {
+      "frame": 6726,
+      "linkFrame": 1053,
+      "attempt": 1,
+      "bytes": 0
+    },
+    {
+      "frame": 7676,
+      "linkFrame": 950,
+      "attempt": 1,
+      "bytes": 0
+    },
+    {
+      "frame": 10098,
+      "linkFrame": 2422,
+      "attempt": 1,
+      "bytes": 0
+    },
+    {
+      "frame": 11437,
+      "linkFrame": 1339,
+      "attempt": 1,
+      "bytes": 0
+    }
+  ],
+  "encoding": [
+    [
+      "-nostdin",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-xerror",
+      "-y",
+      "-f",
+      "rawvideo",
+      "-pixel_format",
+      "rgba",
+      "-video_size",
+      "3840x2160",
+      "-framerate",
+      "60",
+      "-i",
+      "pipe:0",
+      "-filter_threads",
+      "4",
+      "-vf",
+      "vflip,scale=3840:2160:in_range=pc:out_range=tv:out_color_matrix=bt709:flags=lanczos+accurate_rnd+full_chroma_int+full_chroma_inp,format=yuv420p,setsar=1,setparams=range=tv:color_primaries=bt709:color_trc=bt709:colorspace=bt709",
+      "-map",
+      "0:v:0",
+      "-an",
+      "-c:v",
+      "libx264",
+      "-profile:v",
+      "high",
+      "-level:v",
+      "5.2",
+      "-threads:v",
+      "19",
+      "-preset",
+      "slow",
+      "-tune",
+      "animation",
+      "-crf",
+      "15",
+      "-maxrate",
+      "135M",
+      "-bufsize",
+      "185M",
+      "-refs",
+      "4",
+      "-bf",
+      "4",
+      "-g",
+      "120",
+      "-keyint_min",
+      "12",
+      "-x264-params",
+      "aq-mode=3:aq-strength=0.84:deblock=-1,-1:psy-rd=0.74,0.06:colorprim=bt709:transfer=bt709:colormatrix=bt709",
+      "-colorspace",
+      "bt709",
+      "-color_primaries",
+      "bt709",
+      "-color_trc",
+      "bt709",
+      "-color_range",
+      "tv",
+      "-pix_fmt",
+      "yuv420p",
+      "-fps_mode",
+      "passthrough",
+      "-video_track_timescale",
+      "60000"
+    ],
+    [
+      "-nostdin",
+      "-hide_banner",
+      "-loglevel",
+      "error",
+      "-xerror",
+      "-y",
+      "-f",
+      "rawvideo",
+      "-pixel_format",
+      "rgba",
+      "-video_size",
+      "3840x2160",
+      "-framerate",
+      "60",
+      "-i",
+      "pipe:0",
+      "-filter_threads",
+      "2",
+      "-vf",
+      "vflip,scale=1920:1080:in_range=pc:out_range=tv:out_color_matrix=bt709:flags=lanczos+accurate_rnd+full_chroma_int+full_chroma_inp,format=yuv420p,setsar=1,setparams=range=tv:color_primaries=bt709:color_trc=bt709:colorspace=bt709",
+      "-map",
+      "0:v:0",
+      "-an",
+      "-c:v",
+      "libx264",
+      "-profile:v",
+      "high",
+      "-level:v",
+      "4.2",
+      "-threads:v",
+      "6",
+      "-preset",
+      "medium",
+      "-tune",
+      "animation",
+      "-crf",
+      "17.4",
+      "-maxrate",
+      "27M",
+      "-bufsize",
+      "42M",
+      "-refs",
+      "4",
+      "-bf",
+      "4",
+      "-g",
+      "120",
+      "-keyint_min",
+      "12",
+      "-x264-params",
+      "aq-mode=3:aq-strength=0.84:deblock=-1,-1:psy-rd=0.74,0.06:colorprim=bt709:transfer=bt709:colormatrix=bt709",
+      "-colorspace",
+      "bt709",
+      "-color_primaries",
+      "bt709",
+      "-color_trc",
+      "bt709",
+      "-color_range",
+      "tv",
+      "-pix_fmt",
+      "yuv420p",
+      "-fps_mode",
+      "passthrough",
+      "-video_track_timescale",
+      "60000"
+    ]
+  ],
+  "outputs": [
+    {
+      "file": "master-uhd.mp4",
+      "bytes": 2972697018
+    },
+    {
+      "file": "master-hd.mp4",
+      "bytes": 455281427
+    }
+  ],
+  "elapsed": 1495.924
+}

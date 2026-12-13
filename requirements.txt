@@ -1,0 +1,9 @@
+# Only for video verification, spectrum extraction and rebuilding letter outlines.
+# The HTML player and its preview build use no Python packages.
+numpy>=1.26
+scipy>=1.11
+av>=14
+imageio-ffmpeg>=0.5.1
+opencv-python-headless>=4.9
+soundfile>=0.12
+fonttools>=4.50

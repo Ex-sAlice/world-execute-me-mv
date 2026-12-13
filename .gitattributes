@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.svg -text
+*.js linguist-language=JavaScript
+bloom2/glyphs.js linguist-generated=true
+bloom2/envelopes.js linguist-generated=true
+work/bloom2-film/qa/*.json linguist-generated=true

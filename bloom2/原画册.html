@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>在场证明　II　·　八张原画</title>
+<style>
+:root{--ink:#080f42;--rule:#c5c9df;--glass:#3347ba;--red:#ef2344;--pad:clamp(24px,3.7vw,80px);--fine:clamp(11px,.88vw,17px);--body:clamp(14px,1.1vw,21px)}
+*{box-sizing:border-box}
+body{margin:0;min-width:290px;font-family:"Songti SC","Noto Serif CJK SC","SimSun",serif;color:var(--ink);background:#fff}
+button,a{color:inherit;-webkit-tap-highlight-color:transparent}
+button{font:inherit;cursor:pointer;appearance:none;border:0;background:none;padding:0}
+a{text-decoration:none}
+button:focus-visible,a:focus-visible{outline:2px solid var(--glass);outline-offset:4px}
+button:hover,a:hover{color:var(--glass)}
+main{display:grid;grid-template-columns:clamp(216px,18.3vw,440px) 1fr;column-gap:min(4.6vw,100px);height:100vh;height:100svh;min-height:556px;padding:clamp(20px,5.1vh,72px) var(--pad) clamp(20px,3.7vh,60px)}
+.side{display:flex;flex-direction:column;justify-content:space-between;gap:2.5vh;min-height:0}
+.brand{display:flex;align-items:center;gap:.54em;font-size:clamp(25px,2.43vw,54px)}
+h1{letter-spacing:.05em;margin:0;font-weight:600;font-size:1em}
+sup{font:italic .44em Georgia,serif;vertical-align:top;position:relative;left:.12em;top:.13em}
+.orbit{width:1.5em;height:1.5em;stroke:currentColor;stroke-width:1.15;fill:none}
+.signature{margin:.7em 0 0;font:italic clamp(15px,1.33vw,28px)/1.4 Georgia,serif;letter-spacing:.02em}
+.index{display:flex;flex-direction:column}
+nav button{border-top:1px solid var(--rule);display:grid;grid-template-columns:2.24em 1fr auto;align-items:center;text-align:left;height:clamp(41px,6.23vh,92px);font-size:var(--body);letter-spacing:.12em;position:relative;color:#495579}
+nav button:last-child{border-bottom:1px solid var(--rule)}
+nav em{font:italic 1.07em Georgia,serif;letter-spacing:0}
+nav .time{font:normal var(--fine)/1.3 "Cascadia Mono",Consolas,monospace;font-variant-numeric:tabular-nums;letter-spacing:.03em}
+nav [aria-current=true]{font-weight:700;color:var(--ink);border-top-color:currentColor}
+nav [aria-current=true] em,nav [aria-current=true] .time{color:var(--red)}
+nav [aria-current=true]::before{content:"";position:absolute;left:-1.22em;width:.45em;height:.45em;top:calc(50% - .225em);border-radius:50%;background:var(--red)}
+.colophon{display:flex;align-items:center;justify-content:space-between;gap:6px;font:normal var(--fine)/1.3 "Microsoft YaHei",sans-serif;color:#424978;letter-spacing:.108em}
+.colophon .en{font-family:Georgia,serif;letter-spacing:.058em}
+.right{display:flex;flex-direction:column;min-height:0;min-width:0}
+.viewer{width:100%;overflow:hidden;flex:1;min-height:0;position:relative;isolation:isolate;touch-action:pan-y pinch-zoom;display:block}
+.viewer img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;cursor:zoom-in}
+.viewer img[hidden]{display:none}
+.strip{display:flex;align-items:center;gap:clamp(12px,1.55vw,32px);padding-top:2.3vh;margin-top:3vh;border-top:1px solid var(--ink)}
+p{margin:0}
+#note{font-size:clamp(16px,1.29vw,26px);line-height:1.65;letter-spacing:.05em;flex:1}
+#title{white-space:nowrap;font-size:clamp(18px,1.76vw,34px);font-weight:700;letter-spacing:.12em;border-right:1px solid var(--rule);padding-right:clamp(10px,1.14vw,28px)}
+#source,.toplabel{font-family:"Microsoft YaHei",sans-serif;font-size:var(--fine);font-weight:400;letter-spacing:.13em;display:flex;align-items:center;gap:.35em;white-space:nowrap}
+#source svg{width:1.13em;height:1.13em}
+.step{display:flex;gap:8px;align-items:center}
+.step button,.leave{width:clamp(37px,3vw,62px);height:clamp(37px,3vw,62px);display:grid;place-items:center;border-radius:50%;border:1px solid var(--rule)}
+.step button:hover{border-color:var(--ink);background:var(--ink);color:white}
+.step svg{width:57%}
+.toplabel,.leave{display:none}
+body.study main{position:fixed;inset:0;height:100dvh;min-height:0;display:flex;padding:0}
+body.study .right{flex:1}
+body.study .side,body.study .strip{display:none}
+body.study .leave{display:grid;z-index:10;position:fixed;top:20px;right:20px;background:#ffffffed;color:var(--ink)}
+body.study .viewer img{cursor:zoom-out}
+.leave svg{width:55%}
+@media (max-width:960px) and (min-aspect-ratio: 6/5), (max-height:590px) and (min-aspect-ratio: 6/5){
+:root{--pad:18px;--body:13px}
+main{grid-template-columns:175px 1fr;column-gap:20px;padding:13px var(--pad);min-height:325px}
+.side{gap:8px}.brand{font-size:20px}.signature,.colophon{display:none}nav button{height:clamp(31px,9.67vh,50px)}
+.index{margin-bottom:auto}.strip{margin-top:12px;padding-top:11px;gap:10px}
+#title{font-size:16px}#note{font-size:13px}#source{font-size:11px}nav [aria-current=true]::before{left:-.94em}
+}
+@media (max-aspect-ratio: 6/5), (max-width:547px){
+:root{--pad:5vw;--body:14px;--fine:12px}
+main{display:flex;flex-direction:column;gap:20px;padding:clamp(14px,2.75vh,40px) var(--pad) 24px;min-height:470px}
+.side{position:relative;gap:16px;flex-shrink:0}
+.toplabel{display:inline-block;position:absolute;right:0;top:.8em}
+.brand{font-size:clamp(22px,5.1vw,36px)}.signature,.colophon{display:none}
+.index{flex-direction:row;justify-content:space-between;gap:4px}
+nav button{flex:1;display:flex;justify-content:center;align-items:center;height:40px;letter-spacing:0;border-bottom:0;border-top:1px solid var(--rule)}
+nav button:last-child{border-bottom:none}
+nav .time,nav em{display:none}
+nav [aria-current=true]::before{width:5px;height:5px;top:-3px;left:calc(50% - 2.5px)}
+nav [aria-current=true]{color:var(--red)}
+.right{flex:1}
+.strip{display:grid;grid-template-columns:1fr auto auto;column-gap:18px;row-gap:10px;margin-top:18px;padding-top:14px}
+#title{border:none}#title::after{content:attr(data-time);font:normal 12px Consolas,monospace;letter-spacing:.025em;margin-left:.85em;color:var(--red)}
+#note{grid-area:2/1/3/4;font-size:clamp(14px,3.26vw,22px)}
+}
+@media(max-width:440px){nav button{font-size:12px}}
+@media(max-width:349px){nav button span:not(.time){display:none}nav button em{display:inline}.strip{column-gap:10px}}
+</style>
+</head>
+<body>
+<main>
+ <div class="side">
+  <header>
+   <div class="brand">
+    <svg class="orbit" aria-hidden="true" viewBox="0 0 64 64"><ellipse cx="32" cy="32" rx="31" ry="11" transform="rotate(-35 32 32)"/><ellipse cx="32" cy="32" rx="31" ry="11" transform="rotate(35 32 32)"/><ellipse cx="32" cy="32" rx="11" ry="31"/><circle cx="32" cy="32" r="4.7" stroke="none" fill="#ef2344"/></svg>
+    <h1>在场证明<sup>II</sup></h1>
+   </div>
+   <p class="signature">world.execute(me);</p>
+   <span class="toplabel">原画八幅</span>
+  </header>
+  <nav class="index" id="index" aria-label="按歌曲顺序选画"></nav>
+  <div class="colophon"><span>原画八幅</span><span class="en">Music　/　Mili</span></div>
+ </div>
+ <div class="right">
+   <button id="page" type="button" class="viewer" aria-label="隐藏或显示画册说明" aria-pressed="false" title="点击看大图，左右键翻页"></button>
+   <div class="strip">
+    <span id="title"></span>
+    <p id="note" aria-live="polite"></p>
+    <a id="source" target="_blank" rel="noopener" href="plates/31-tangent.png">原图<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13L13 3M3 3H13V13" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+    <div class="step">
+     <button type="button" id="prev" aria-label="上一幅" title="上一幅（←）"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 16H29M13 6L3 16 13 26" stroke-width="1.7" fill="none" stroke="currentColor"/></svg></button>
+     <button type="button" id="next" aria-label="下一幅" title="下一幅（→）"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 16H29M19 6L29 16 19 26" stroke-width="1.7" fill="none" stroke="currentColor"/></svg></button>
+    </div>
+   </div>
+ </div>
+</main>
+<button type="button" id="leave" class="leave" aria-label="显示画册说明" title="返回（Esc）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5 19 19" stroke-width="1.5" fill="none" stroke="currentColor"/></svg></button>
+<script>
+'use strict';
+const works=[
+  ["31-tangent","相切","00:40.67","只要碰到一次，就能记住你的方向。","她枕在袖子上，正看向蝴蝶。"],
+  ["37-depth","入水","00:58.55","靠近水面时，你也朝我靠近。","她低头靠近水面，闭上眼睛。"],
+  ["32-laughter","笑意","01:08.30","你先笑。我跟着学会的。","她闭眼大笑，露出小小的虎牙。"],
+  ["33-purr","呼噜","01:24.67","这一声，借小猫替我说。","她眨了一只眼，和怀里的小猫贴在一起。"],
+  ["13-shelter","捧星","01:26.63","你只点了一下。我用两只手接住了。","她舒展双翼，低头望向合拢的双手。"],
+  ["34-nocturne","回眸","01:42.78","这一眼，等到灯暗下去再还给你。","她挽起长发穿着黑裙回眸，颈后缀着红宝石。"],
+  ["35-brave","逞强","02:05.42","笑已经学会了。眼泪却没有听话。","她看向观众，眼里含泪，仍然有一点笑意。"],
+  ["36-reader","问我","03:02.54","这一页没有答案。你再问我一次。","她从一本书后探出头，透过圆眼镜上方看向观众。"]
+];
+const el=id=>document.getElementById(id);
+const n=works.length,menu=el('index'),page=el('page');
+let current=-1,down=null,study=false,ignoreClick=false;
+const pick=i=>{
+ current=(i+n)%n;
+ const [file,name,time,note]=works[current];
+ for(let k=0;k<n;k++){
+    const chosen=current===k;
+    page.children[k].hidden=!chosen;
+    menu.children[k].setAttribute('aria-current',String(chosen))
+ }
+ el('title').textContent=name;
+ el('title').dataset.time=time;
+ el('note').textContent=note;
+ el('source').href='plates/'+file+'.png';
+ page.setAttribute('aria-label',name+'。'+works[current][4]+' 点击切换大图。')
+};
+for(const [i,[file,name,time,note,alt]] of works.entries()){
+ const picture=new Image();
+ picture.src='plates/'+file+'.png';picture.alt=alt;
+ picture.hidden=true;picture.draggable=false;
+ page.append(picture);
+ const b=document.createElement('button');
+ b.type='button';
+ const number=String(i+1).padStart(2,'0');
+ b.innerHTML='<em>'+number+'</em><span>'+name+'</span><span class="time">'+time+'</span>';
+ b.setAttribute('aria-label','第'+(i+1)+'幅，'+name+'，'+time);
+ b.onclick=()=>pick(i);menu.append(b)
+}
+function expand(v){
+ study=!!v;document.body.classList.toggle('study',study);
+ page.setAttribute('aria-pressed',String(study));
+ if(document.activeElement===el('leave'))page.focus({preventScroll:true})
+}
+el('prev').onclick=()=>pick(current-1);
+el('next').onclick=()=>pick(current+1);
+el('leave').onclick=()=>expand(false);
+page.onclick=e=>{
+ if(!ignoreClick||!e.detail)expand(!study);
+ ignoreClick=false
+};
+page.onpointerdown=e=>{
+ ignoreClick=false;
+ if(e.isPrimary){down={x:e.clientX,y:e.clientY};page.setPointerCapture(e.pointerId)}
+ else down=null
+};
+page.onpointerup=e=>{
+ if(down&&Math.abs(e.clientX-down.x)>28&&Math.abs(e.clientX-down.x)>Math.abs(e.clientY-down.y)){
+   ignoreClick=true;pick(current+(e.clientX<down.x?1:-1))
+ }
+ down=null
+};
+page.onpointercancel=()=>down=null;
+document.addEventListener('keydown',event=>{
+ if(event.ctrlKey||event.altKey||event.metaKey)return;
+ if(event.key==='ArrowLeft')pick(current-1);
+ else if(event.key==='ArrowRight')pick(current+1);
+ else if(event.key==='Escape')expand(false);
+ else if(event.key==='Home')pick(0);
+ else if(event.key==='End')pick(n-1);
+ else if(/^[1-8]$/.test(event.key))pick(+event.key-1);
+ else return;
+ if(menu.contains(document.activeElement))menu.children[current].focus({preventScroll:true});
+ event.preventDefault()
+});
+const at=works.findIndex(p=>location.hash==='#'+p[0]);
+pick(at===-1?0:at)
+</script>
+</body>
+</html>
